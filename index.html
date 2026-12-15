@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d14">
+  <title>CHESS: LIMIT BREAKER — v0.1.1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Chess Limit Breaker home">
+      <span class="brand-mark">♜</span><span>CHESS<span class="brand-colon">:</span> LIMIT BREAKER</span>
+      <small>v0.1.1</small>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="armies">Armies</button>
+      <button class="nav-link" data-page="play">Play</button>
+      <button class="nav-link" data-page="builder">Builder</button>
+      <button class="nav-link" data-page="library">Library</button>
+    </nav>
+    <div class="top-status"><span class="status-dot"></span> PROTOTYPE</div>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> THE BOARD HAS NO LIMITS</div>
+          <h1>BREAK THE<br><em>STANDARD.</em></h1>
+          <p class="hero-desc">A character-driven chess battler where every army brings its own pieces, powers, and playstyle.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-go="armies">Explore armies <span>↗</span></button>
+            <button class="btn btn-ghost" data-go="play">View board <span>→</span></button>
+          </div>
+          <div class="hero-meta"><span>01</span><i></i> EVENT HORIZON COLLECTIONS</div>
+        </div>
+        <div class="hero-board-wrap">
+          <div class="board-label"><span>STANDARD MODE</span><span>8 × 8</span></div>
+          <div class="mini-board" id="heroBoard" aria-label="Decorative chess board"></div>
+          <div class="board-caption"><b>GD STREAMERS</b><span>GAMING COLLECTION · DEC 2026</span></div>
+        </div>
+      </div>
+      <div class="section-heading">
+        <div><div class="eyebrow">FEATURED COLLECTION</div><h2>EVENT HORIZON</h2></div>
+        <button class="text-link" data-go="armies">All collections <span>↗</span></button>
+      </div>
+      <div class="collection-grid">
+        <article class="collection-card featured">
+          <div class="card-topline"><span class="pill live">AVAILABLE</span><span>DEC 2026</span></div>
+          <div class="collection-art gd-art"><div class="art-symbol">♞</div><div class="art-orbit"></div></div>
+          <div class="collection-info"><div class="eyebrow">GAMING</div><h3>GD STREAMERS</h3><p>Eight character forms. One standard board. Unlimited chaos.</p><button class="card-link" data-go="armies">View army <span>→</span></button></div>
+        </article>
+        <article class="collection-card tbd-card">
+          <div class="card-topline"><span class="pill muted">COMING LATER</span><span>JAN 2027</span></div>
+          <div class="collection-art anime-art"><div class="tbd-stamp">TBD</div><div class="art-ring"></div></div>
+          <div class="collection-info"><div class="eyebrow">ANIME / MANGA</div><h3>TO BE DETERMINED</h3><p>This theme is intentionally unfinished. Its collection details will be announced later.</p><span class="card-link disabled">Details not available</span></div>
+        </article>
+        <article class="collection-card fusion-card">
+          <div class="card-topline"><span class="pill muted">SPECIAL MODE</span><span>FEB 2027</span></div>
+          <div class="collection-art fusion-art"><div class="fusion-symbol">∞</div><div class="fusion-grid"></div></div>
+          <div class="collection-info"><div class="eyebrow">CROSS-COLLECTION</div><h3>FUSION MODE</h3><p>Combine armies on a larger 12 × 12 battlefield.</p><button class="card-link" data-go="play">Explore mode <span>→</span></button></div>
+        </article>
+      </div>
+      <div class="bottom-strip"><span>CHESS: LIMIT BREAKER <b>v0.1.1</b></span><span>BUILT FOR THE UNPREDICTABLE <i>✦</i></span></div>
+    </section>
+
+    <section class="page" id="armies">
+      <div class="page-intro"><div class="eyebrow">COLLECTION DATABASE / 01</div><h1>CHOOSE YOUR<br><em>ARMY.</em></h1><p>Every army has its own roster, identity, and battlefield rules.</p></div>
+      <div class="army-feature">
+        <div class="army-feature-art"><div class="feature-rune">♜</div><div class="feature-circle"></div><span>GAMING · EVENT HORIZON</span></div>
+        <div class="army-feature-copy"><div class="row-between"><span class="pill live">COMPLETE</span><span class="small-code">EH / 001</span></div><h2>GD STREAMERS</h2><p>A creator-themed army built around signature abilities, evolving pawns, and chaotic captures.</p><div class="stat-row"><div><b>8</b><span>CHARACTER FORMS</span></div><div><b>8×8</b><span>BOARD SIZE</span></div><div><b>6</b><span>STARTING ROLES</span></div></div><button class="btn btn-primary" data-go="library">Open character library <span>↗</span></button></div>
+      </div>
+      <div class="section-heading compact"><div><div class="eyebrow">OTHER THEMES</div><h2>THE HORIZON</h2></div></div>
+      <div class="theme-row">
+        <div class="theme-tile"><span class="theme-icon">◈</span><div><b>ANIME / MANGA</b><small>Theme status: TBD · Jan 2027</small></div><span class="pill muted">TBD</span></div>
+        <div class="theme-tile"><span class="theme-icon">∞</span><div><b>FUSION MODE</b><small>Multi-army mode · Feb 2027</small></div><span class="pill muted">SPECIAL</span></div>
+      </div>
+    </section>
+
+    <section class="page" id="play">
+      <div class="page-intro"><div class="eyebrow">BATTLE CONFIGURATION / 02</div><h1>SET THE<br><em>BOARD.</em></h1><p>Choose a mode and preview its battlefield dimensions.</p></div>
+      <div class="play-layout">
+        <div class="mode-panel">
+          <label for="modeSelect">GAME MODE</label>
+          <select id="modeSelect"><option value="standard">Standard Mode — one army</option><option value="fusion">Fusion Mode — combine armies</option></select>
+          <div class="mode-note" id="modeNote">Standard Army uses an 8 × 8 board. GD Streamers is a Standard Army.</div>
+          <div class="mode-spec"><span>BOARD DIMENSIONS</span><b id="boardSize">8 × 8</b></div>
+          <div class="mode-spec"><span>ARMY RULE</span><b id="armyRule">One army</b></div>
+          <button class="btn btn-primary full" id="refreshBoard">Generate preview <span>↻</span></button>
+          <p class="prototype-note">This is a board preview only. Match logic and live gameplay are not implemented in v0.1.1.</p>
+        </div>
+        <div class="board-preview-panel"><div class="board-label"><span id="boardModeLabel">STANDARD MODE</span><span id="boardDimensionLabel">8 × 8</span></div><div class="large-board" id="largeBoard"></div><div class="board-legend"><span><i class="legend-light"></i> LIGHT SQUARE</span><span><i class="legend-dark"></i> DARK SQUARE</span></div></div>
+      </div>
+    </section>
+
+    <section class="page" id="builder">
+      <div class="page-intro"><div class="eyebrow">CUSTOM ARMY WORKSHOP / 03</div><h1>BUILD YOUR<br><em>LINEUP.</em></h1><p>Plan a custom army concept. This early build is a visual planning space.</p></div>
+      <div class="builder-panel">
+        <div class="builder-head"><div><div class="eyebrow">NEW CONFIGURATION</div><h2>ARMY BLUEPRINT</h2></div><span class="pill muted">PREVIEW</span></div>
+        <label for="armyName">ARMY NAME</label><input id="armyName" type="text" placeholder="Name your army…" maxlength="32">
+        <label for="armyTheme">THEME</label><select id="armyTheme"><option>Gaming</option><option>Anime / Manga — TBD</option><option>Original</option><option>Fusion</option></select>
+        <label for="armySize">ARMY SIZE</label><select id="armySize"><option value="8">Standard — 8 × 8</option><option value="12">Big — 12 × 12</option></select>
+        <button class="btn btn-primary" id="createBlueprint">Create blueprint <span>↗</span></button>
+        <div class="blueprint-result" id="blueprintResult">Your blueprint preview will appear here.</div>
+      </div>
+    </section>
+
+    <section class="page" id="library">
+      <div class="page-intro"><div class="eyebrow">CHARACTER DATABASE / 04</div><h1>THE<br><em>ROSTER.</em></h1><p>GD Streamers · Model references supplied for the v0.1.1 collection.</p></div>
+      <div class="library-toolbar"><div><span class="pill live">8 REFERENCES RECEIVED</span><span class="small-code">GD STREAMERS / 8×8</span></div><input id="rosterSearch" type="search" placeholder="Search characters…" aria-label="Search characters"></div>
+      <div class="roster-grid" id="rosterGrid">
+        <article class="roster-card" data-name="king sammelot king"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTonpgSQp7xpcyi-93hibOaxocmne2cXvIiyv7xgMdubA&amp;s=10" alt="King Sammelot supplied model reference"><span class="role-tag">KING</span></div><div class="roster-copy"><div class="roster-number">01 / ROYAL</div><h3>King Sammelot</h3><p>Marcus Protection · Bully Marcus</p></div></article>
+        <article class="roster-card" data-name="zoink queen"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmsDpTjzqdNAGLwSFR3AcGVNCm6vzsp9UnJBFKmeImw&amp;s=10" alt="Zoink supplied model reference"><span class="role-tag">QUEEN</span></div><div class="roster-copy"><div class="roster-number">02 / ROYAL</div><h3>Zoink</h3><p>OH MY GODS · TABLE DESTROY</p></div></article>
+        <article class="roster-card" data-name="wpopoff popoff rook"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjrbythvVXa1VeJ17v-neasw7MeZ7D_rJnnYq9TDFwFA&amp;s=10" alt="WPopoff supplied model reference"><span class="role-tag">ROOK</span></div><div class="roster-copy"><div class="roster-number">03 / HEAVY</div><h3>WPopoff</h3><p>2 PIECES IN A DAY</p></div></article>
+        <article class="roster-card" data-name="doggie bishop"><div class="roster-image"><img src="https://pbs.twimg.com/profile_images/1978022598370828288/aa1-Ha17_400x400.jpg" alt="Doggie supplied model reference"><span class="role-tag">BISHOP</span></div><div class="roster-copy"><div class="roster-number">04 / DIAGONAL</div><h3>Doggie</h3><p>97 CURSE</p></div></article>
+        <article class="roster-card" data-name="trick knight"><div class="roster-image"><img src="https://cdn.shopify.com/s/files/1/0125/8261/7145/files/h08DPxuMTpgN5cGoOzWFKDRSb62CWD_H4pgXdEljPr0_1000x.png.webp?v=1793354619" alt="Trick supplied model reference"><span class="role-tag">KNIGHT</span></div><div class="roster-copy"><div class="roster-number">05 / JUMPER</div><h3>Trick</h3><p>HEADBOP</p></div></article>
+        <article class="roster-card" data-name="vortrox pawn"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQken1FlVXUKKTKJzx-x_sNt3nI079hmR2MDpsL-qWjng&amp;s=10" alt="Vortrox supplied model reference"><span class="role-tag">PAWN</span></div><div class="roster-copy"><div class="roster-number">06 / EVOLUTION</div><h3>Vortrox</h3><p>SUPERBUFF · Evolves through piece ranks</p></div></article>
+        <article class="roster-card" data-name="marcus spawned pawn"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSQXNH1z-airW4QhWjYC9HSLIPrxOxVioksekjqED4hw&amp;s=10" alt="Marcus supplied model reference"><span class="role-tag">SPAWNED PAWN</span></div><div class="roster-copy"><div class="roster-number">07 / SPAWNED</div><h3>Marcus</h3><p>Normal Pawn movement · promotes to McGrammelot</p></div></article>
+        <article class="roster-card" data-name="mcgrammelot queen promotion"><div class="roster-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2xEttodY3NGw1VjMV-9oWPv9C-RhIK-h7ouiBCBeAkA&amp;s=10" alt="McGrammelot supplied model reference"><span class="role-tag">PROMOTION</span></div><div class="roster-copy"><div class="roster-number">08 / ASCENDED</div><h3>McGrammelot</h3><p>Queen movement · Unexpected Copying</p></div></article>
+      </div>
+      <div class="library-footnote">Images above use the exact reference links supplied for this project. They are visual references, not finished 3D model assets. White/Black variants and unique animations are part of the planned model direction.</div>
+    </section>
+  </main>
+
+  <footer><span>♜ CHESS: LIMIT BREAKER</span><span>VERSION 0.1.1 · EARLY WEBSITE PROTOTYPE</span><span>© 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
